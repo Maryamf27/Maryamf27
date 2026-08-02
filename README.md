@@ -71,7 +71,7 @@
 
 ## 🚀 Featured Project
 
-> 🌐 **Portfolio** → [personal-portfolio-gqhb.vercel.app](https://personal-portfolio-gqhb.vercel.app)
+> 🌐 **Portfolio** → https://maryam-fatima.vercel.app/
 >
 > 💬 Currently building a **real-time Chat App** with React, Node.js, Socket.io & MongoDB.
 
