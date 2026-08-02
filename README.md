@@ -18,7 +18,7 @@
 - 🎓 Currently pursuing **BS Computer Science**
 - 🌱 Learning **System Design, WebSockets & Cloud Deployment**
 - 💬 Ask me about **TypeScript, React, Next.js, Node.js, MongoDB**
-- 🌐 Portfolio: [personal-portfolio-gqhb.vercel.app](https://personal-portfolio-gqhb.vercel.app)
+- 🌐 Portfolio: https://maryam-fatima.vercel.app/
 - 📫 Reach me at **maryam27cs@gmail.com**
 - 🌙 Fun fact: I debug best at midnight
 
