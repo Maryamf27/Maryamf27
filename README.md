@@ -98,7 +98,7 @@ Passionate about building **scalable web applications** with clean UI and modern
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=maryamf27&hide_border=true&background=0D1117&stroke=C17B94&ring=C17B94&fire=D4A879&currStreakNum=F8FAFC&sideNums=A89486&currStreakLabel=C17B94&sideLabels=A89486&dates=A89486" alt="GitHub Streak" width="97%" />
+  <img src="https://streak-stats.demolab.com/?user=maryamf27&hide_border=true&background=0D1117&stroke=C17B94&ring=C17B94&fire=D4A879&currStreakNum=F8FAFC&sideNums=A89486&currStreakLabel=C17B94&sideLabels=A89486&dates=A89486" alt="GitHub Streak" width="48%" />
 </p>
 
 <p align="center">
