@@ -142,7 +142,7 @@ Passionate about building **scalable web applications** with clean UI and modern
 <br />
 
 <p align="center">
-  <sub>✦ <i>"Crafting code with purpose, designing with intent."</i> ✦</sub>
+  <h4 align="center">✦ <i>Crafting code with purpose, designing with intent.</i> ✦</h4>
 </p>
 
 <p align="center">
